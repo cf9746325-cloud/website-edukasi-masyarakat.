@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Masyarakat Super Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Edukasi Masyarakat</div>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#informasi">Informasi</a></li>
+                <li><a href="#tips">Tips & Edukasi</a></li>
+            </ul>
+        </nav>
+        <button id="darkModeToggle" class="dark-btn" title="Mode Gelap">
+  <i class="fas fa-moon"></i>
+</button>
+
+    </header>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <input type="text" id="searchInput" placeholder="Cari kategori...">
+    </section>
+
+    <!-- Beranda -->
+    <section id="beranda" class="section parallax">
+        <h1>Selamat Datang di Portal Edukasi Masyarakat</h1>
+        <p>Website ini memberikan informasi edukatif lengkap untuk kesehatan, lingkungan, sanitasi, dan keamanan pangan. Temukan tips dan panduan praktis agar hidup lebih sehat dan aman.</p>
+    </section>
+
+    <!-- Informasi Penting -->
+    <section id="informasi" class="section">
+        <h2>Informasi Penting</h2>
+        <div class="card-container" id="cardContainer">
+
+            <!-- Card 1: Kesehatan Lingkungan -->
+            <div class="card" data-title="Kesehatan Lingkungan">
+                <div class="card-front"><i class="fas fa-leaf fa-3x"></i><h3>Kesehatan Lingkungan</h3><p>Menjaga lingkungan bersih untuk mencegah penyakit.</p></div>
+                <div class="card-back">
+                    <h3>Kesehatan Lingkungan</h3>
+                    <p>Pastikan lingkungan rumah bersih, saluran air tidak tersumbat, dan tidak ada genangan air. Bersihkan halaman rumah secara rutin. Ajarkan keluarga untuk selalu menjaga kebersihan lingkungan dan tidak membuang sampah sembarangan.</p>
+                    <p>Lingkungan bersih juga membantu mengurangi populasi vektor penyakit, mengurangi polusi udara dan menjaga kualitas air.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Kesadaran Sanitasi -->
+            <div class="card" data-title="Kesadaran Sanitasi">
+                <div class="card-front"><i class="fas fa-hand-sparkles fa-3x"></i><h3>Kesadaran Sanitasi</h3><p>Cuci tangan, jamban bersih, kelola limbah.</p></div>
+                <div class="card-back">
+                    <h3>Kesadaran Sanitasi</h3>
+                    <p>Cuci tangan minimal 20 detik sebelum dan sesudah makan. Gunakan jamban yang bersih dan aman. Kelola limbah rumah tangga agar tidak mencemari lingkungan.</p>
+                    <p>Sanitasi yang baik mencegah penyakit menular, menjaga anak-anak tetap sehat, dan meningkatkan kualitas hidup keluarga.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Pengelolaan Sampah -->
+            <div class="card" data-title="Pengelolaan Sampah">
+                <div class="card-front"><i class="fas fa-recycle fa-3x"></i><h3>Pengelolaan Sampah</h3><p>Pilah sampah organik & anorganik.</p></div>
+                <div class="card-back">
+                    <h3>Pengelolaan Sampah</h3>
+                    <p>Sampah organik dapat diolah menjadi kompos, sementara sampah anorganik dapat dijual atau didaur ulang. Pisahkan sampah rumah tangga menjadi kategori berbeda.</p>
+                    <p>Pembuangan sampah yang tepat membantu mengurangi pencemaran tanah dan air, mengurangi bau, dan mencegah penyakit.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Air Bersih -->
+            <div class="card" data-title="Air Bersih">
+                <div class="card-front"><i class="fas fa-tint fa-3x"></i><h3>Air Bersih</h3><p>Gunakan air bersih & higienis.</p></div>
+                <div class="card-back">
+                    <h3>Air Bersih</h3>
+                    <p>Gunakan air bersih untuk minum, memasak, dan membersihkan rumah. Rebus air bila perlu. Simpan air dalam wadah tertutup agar terhindar dari kontaminasi.</p>
+                    <p>Air bersih mencegah diare, penyakit kulit, dan masalah kesehatan lainnya. Pastikan sumber air selalu terlindungi dari limbah dan polusi.</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Pengendalian Vektor -->
+            <div class="card" data-title="Pengendalian Vektor">
+                <div class="card-front"><i class="fas fa-bug fa-3x"></i><h3>Pengendalian Vektor</h3><p>Hindari genangan air & nyamuk.</p></div>
+                <div class="card-back">
+                    <h3>Pengendalian Vektor</h3>
+                    <p>Hindari sarang nyamuk dengan menutup penampungan air dan membersihkan lingkungan dari sampah. Nyamuk dapat menularkan DBD, malaria, dan chikungunya.</p>
+                    <p>Pemberantasan vektor rutin setiap minggu sangat penting untuk lingkungan yang sehat dan aman dari penyakit menular.</p>
+                </div>
+            </div>
+
+            <!-- Card 6: Polusi Udara -->
+            <div class="card" data-title="Polusi Udara">
+                <div class="card-front"><i class="fas fa-smog fa-3x"></i><h3>Polusi Udara</h3><p>Kurangi polusi udara di rumah & lingkungan.</p></div>
+                <div class="card-back">
+                    <h3>Polusi Udara</h3>
+                    <p>Polusi udara dapat menyebabkan gangguan pernapasan dan penyakit jantung. Ventilasi rumah dengan baik, hindari asap rokok, dan jangan bakar sampah sembarangan.</p>
+                    <p>Tanam pohon di sekitar rumah untuk membantu menyaring udara dan menciptakan lingkungan sehat.</p>
+                </div>
+            </div>
+
+            <!-- Card 7: Kesehatan Mental -->
+            <div class="card" data-title="Kesehatan Mental">
+                <div class="card-front"><i class="fas fa-brain fa-3x"></i><h3>Kesehatan Mental</h3><p>Penting menjaga kesehatan mental keluarga.</p></div>
+                <div class="card-back">
+                    <h3>Kesehatan Mental</h3>
+                    <p>Lakukan aktivitas santai, olahraga ringan, tidur cukup, dan interaksi dengan keluarga. Kesehatan mental berpengaruh pada produktivitas dan kualitas hidup.</p>
+                    <p>Bicarakan masalah dengan orang terdekat, gunakan hobi sebagai relaksasi, dan hindari stres berlebihan untuk menjaga kesejahteraan mental.</p>
+                </div>
+            </div>
+
+            <!-- Card 8: Keamanan Pangan -->
+            <div class="card" data-title="Keamanan Pangan">
+                <div class="card-front"><i class="fas fa-utensils fa-3x"></i><h3>Keamanan Pangan</h3><p>Pastikan makanan aman & higienis.</p></div>
+                <div class="card-back">
+                    <h3>Keamanan Pangan</h3>
+                    <p>Cuci sayur & buah sebelum dimakan, masak makanan hingga matang, dan simpan makanan di tempat bersih. Hindari makanan kadaluarsa atau tidak higienis.</p>
+                    <p>Keamanan pangan mencegah keracunan, diare, dan penyakit menular lainnya. Selalu cek label & tanggal kedaluwarsa makanan.</p>
+                </div>
+            </div>
+
+            <!-- Card 9: Kebersihan Rumah -->
+            <div class="card" data-title="Kebersihan Rumah">
+                <div class="card-front"><i class="fas fa-house fa-3x"></i><h3>Kebersihan Rumah</h3><p>Rumah bersih untuk keluarga sehat.</p></div>
+                <div class="card-back">
+                    <h3>Kebersihan Rumah</h3>
+                    <p>Bersihkan lantai, perabot, dan area dapur secara rutin. Gunakan disinfektan untuk mengurangi bakteri dan virus.</p>
+                    <p>Lingkungan rumah yang bersih membantu mencegah penyakit pernapasan, alergi, dan infeksi kulit.</p>
+                </div>
+            </div>
+
+            <!-- Card 10: Energi Bersih -->
+            <div class="card" data-title="Energi Bersih">
+                <div class="card-front"><i class="fas fa-bolt fa-3x"></i><h3>Energi Bersih</h3><p>Gunakan energi ramah lingkungan.</p></div>
+                <div class="card-back">
+                    <h3>Energi Bersih</h3>
+                    <p>Gunakan listrik hemat energi, panel surya, dan lampu LED. Hindari penggunaan bahan bakar fosil berlebihan.</p>
+                    <p>Energi bersih mengurangi polusi dan dampak perubahan iklim, serta menghemat biaya rumah tangga.</p>
+                </div>
+            </div>
+
+            <!-- Card 11: Gaya Hidup Sehat -->
+            <div class="card" data-title="Gaya Hidup Sehat">
+                <div class="card-front"><i class="fas fa-running fa-3x"></i><h3>Gaya Hidup Sehat</h3><p>Olahraga & pola makan seimbang.</p></div>
+                <div class="card-back">
+                    <h3>Gaya Hidup Sehat</h3>
+                    <p>Lakukan olahraga ringan 30 menit per hari, konsumsi sayur, buah, dan air putih cukup. Hindari merokok dan minum alkohol berlebihan.</p>
+                    <p>Gaya hidup sehat mencegah penyakit kronis, meningkatkan energi, dan kualitas hidup lebih baik.</p>
+                </div>
+            </div>
+
+            <!-- Card 12: Kesadaran Bencana -->
+            <div class="card" data-title="Kesadaran Bencana">
+                <div class="card-front"><i class="fas fa-exclamation-triangle fa-3x"></i><h3>Kesadaran Bencana</h3><p>Siap menghadapi bencana alam.</p></div>
+                <div class="card-back">
+                    <h3>Kesadaran Bencana</h3>
+                    <p>Pelajari rute evakuasi, siapkan tas darurat, dan ketahui nomor darurat setempat. Ajarkan keluarga cara tanggap saat bencana.</p>
+                    <p>Kesiapsiagaan mencegah korban dan kerugian lebih besar saat terjadi bencana alam seperti banjir, gempa, atau kebakaran.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Tips & Edukasi -->
+    <section id="tips" class="section parallax">
+        <h2>Tips & Edukasi</h2>
+        <ul>
+            <li>Cuci tangan pakai sabun minimal 20 detik sebelum & sesudah makan.</li>
+            <li>Pilah sampah organik dan anorganik di rumah.</li>
+            <li>Gunakan air bersih & higienis untuk minum & memasak.</li>
+            <li>Pastikan jamban selalu bersih dan tidak bocor.</li>
+            <li>Hindari genangan air untuk mencegah nyamuk.</li>
+            <li>Ajarkan keluarga membuang sampah pada tempatnya.</li>
+            <li>Lakukan pengecekan rutin lingkungan rumah.</li>
+            <li>Gunakan masker saat membersihkan lingkungan berdebu.</li>
+            <li>Ventilasi rumah untuk sirkulasi udara baik.</li>
+            <li>Olahraga ringan & tidur cukup untuk kesehatan mental.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Edukasi Masyarakat. Semua hak dilindungi.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
